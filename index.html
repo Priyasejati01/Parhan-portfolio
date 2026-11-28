@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parhan Adjie Pahlevi | Front-End Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Efek Partikel Sparkle -->
+  <canvas id="sparkle-canvas"></canvas>
+
+  <!-- Navigasi -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">PARHAN<span>.DEV</span></a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Tech Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section + 3D Lanyard ID Card -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="badge">
+            <span class="dot"></span> Open for Collaborations
+          </div>
+          <h1>Hi, I'm <br /><span class="gradient-text">Parhan Adjie Pahlevi</span></h1>
+          <p class="subtitle">
+            Front-End Web Developer yang fokus membangun antarmuka web bersih, interaktif, dan fungsional menggunakan HTML, CSS, dan JavaScript modern.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+            <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+          </div>
+        </div>
+
+        <!-- 3D Lanyard Card -->
+        <div class="lanyard-wrapper">
+          <div class="lanyard-strap"></div>
+          <div class="lanyard-clip"></div>
+          <div class="id-card" id="id-card">
+            <div class="card-glare" id="card-glare"></div>
+            <div class="card-header">
+              <span class="card-tag">DEVELOPER PASS</span>
+              <span class="card-year">2026</span>
+            </div>
+            <div class="photo-frame">
+              <img src="foto.jpeg" alt="Parhan Adjie Pahlevi" onerror="this.src='https://placehold.co/300x300/131826/38bdf8?text=PAP'" />
+            </div>
+            <div class="card-info">
+              <h2>Parhan Adjie Pahlevi</h2>
+              <p class="role">Front-End Developer</p>
+              <div class="card-meta">
+                <span>ID: #PAP-01</span>
+                <span>Semarang, ID</span>
+              </div>
+            </div>
+            <div class="barcode"></div>
+          </div>
+          <p class="lanyard-hint">Arahkan kursor ke kartu</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">PORTFOLIO</span>
+          <h2>Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: ZakatMate -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-badge">Featured Web App</span>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+            <h3>ZakatMate</h3>
+            <p>
+              Aplikasi kalkulator zakat berbasis web yang akurat dan mudah digunakan. Mengintegrasikan referensi nisab 85g emas standar BAZNAS melalui arsitektur data terpusat (<code>api-harga.json</code>) dan antarmuka perhitungan yang bersih.
+            </p>
+            <div class="tech-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>JSON Data</span>
+            </div>
+          </article>
+
+          <!-- Project 2: Interactive 3D Lanyard -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-badge">UI / Creative Coding</span>
+              <div class="project-links">
+                <a href="#home">Live Preview ↗</a>
+              </div>
+            </div>
+            <h3>Interactive 3D Lanyard Pass</h3>
+            <p>
+              Komponen kartu identitas digital interaktif berbasis Vanilla JavaScript dan CSS 3D transforms dengan efek pantulan cahaya dinamis, partikel kilau halus, dan estetika neon minimalis.
+            </p>
+            <div class="tech-tags">
+              <span>Vanilla JS</span>
+              <span>CSS 3D</span>
+              <span>HTML Canvas</span>
+            </div>
+          </article>
+
+          <!-- Project 3: Template Proyek Berikutnya -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-badge">Front-End Web</span>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" rel="noopener">Repository ↗</a>
+              </div>
+            </div>
+            <h3>Personal Web Dashboard</h3>
+            <p>
+              Eksplorasi antarmuka responsif bergaya dark-mode dengan tata letak modular, tipografi modern, dan performa ringan tanpa ketergantungan framework berat.
+            </p>
+            <div class="tech-tags">
+              <span>HTML5</span>
+              <span>Modern CSS</span>
+              <span>Responsive UI</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">CAPABILITIES</span>
+          <h2>Tech Stack & Tools</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-item">
+            <h4>HTML5 & Semantic Web</h4>
+            <p>Struktur dokumen bersih, aksesibel, dan SEO-friendly.</p>
+          </div>
+          <div class="skill-item">
+            <h4>CSS3 & Modern Layout</h4>
+            <p>Flexbox, Grid, animasi halus, dan desain responsif.</p>
+          </div>
+          <div class="skill-item">
+            <h4>JavaScript (ES6+)</h4>
+            <p>Manipulasi DOM, interaksi dinamis, dan pengolahan data JSON.</p>
+          </div>
+          <div class="skill-item">
+            <h4>Git, GitHub & VS Code</h4>
+            <p>Version control terstruktur dan deployment web statis.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-box">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2>Tertarik Berkolaborasi?</h2>
+          <p>
+            Silakan hubungi saya untuk diskusi proyek web front-end, kolaborasi pengembangan, atau sekadar menyapa.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:parhan@example.com" class="btn btn-primary">Email Saya</a>
+            <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Parhan Adjie Pahlevi. Built with HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
